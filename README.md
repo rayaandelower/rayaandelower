@@ -1,8 +1,8 @@
 ![Web Developer](https://www.facebook.com/photo/?fbid=782628332806995&set=a.762752654794563)
-### Hi there 👋, It's Rayaan Ahmed Delower
+### Hi there 👋, It's Deloar Hossain
 #### Web Developer
 
-Sup! It's Delower. A full-stack Web Developer who is passionate & dedicated. I’m working with frontend development, WordPress, Elementor pro, Divi builder, wp bakery page builder, and designing responsive landing pages. I have the skills and knowledge to make you satisfied with my Creativity.
+Sup! It's Deloar. Web Developer who is passionate & dedicated. I’m working with frontend development, WordPress, Elementor pro, Divi builder, wp bakery page builder, and designing responsive landing pages. I have the skills and knowledge to make you satisfied with my Creativity.
 
 Skills: PHP/ JS / HTML / CSS / WordPress Expert
 
