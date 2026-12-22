@@ -1,4 +1,3 @@
-![Web Developer]
 ### Hi there 👋, It's Deloar Hossain
 #### Web Developer
 
