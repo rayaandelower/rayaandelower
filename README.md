@@ -1,4 +1,4 @@
-![Web Developer](https://www.facebook.com/photo/?fbid=782628332806995&set=a.762752654794563)
+![Web Developer]
 ### Hi there 👋, It's Deloar Hossain
 #### Web Developer
 
